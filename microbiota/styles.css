@@ -25,3 +25,25 @@
  .hero-image.transformation img{width:1500px;max-width:none;left:auto;right:0;position:absolute;transform:none;object-fit:cover;object-position:right top}
  .hero-image.transformation{background:linear-gradient(rgba(7,62,53,.82),rgba(7,62,53,.82)),url('assets/hero-transformacion.webp') left top/cover no-repeat}
 }
+
+/* First screen: immersive on laptops, bounded on large and ultrawide displays. */
+@media(min-width:621px){
+ header{max-width:1920px;margin-inline:auto}
+ .hero{width:100%;max-width:1920px;margin-inline:auto;min-height:calc(100svh - 88px);min-height:min(1000px,calc(100svh - 88px));align-items:center}
+ .hero-copy{width:100%;max-width:720px;padding:clamp(32px,5vh,72px) 7% clamp(32px,5vh,72px) 10%}
+ .hero-image.transformation img{position:absolute;inset:0 0 0 auto;width:100%;height:100%;transform:translateX(12%);object-fit:cover;object-position:right top}
+}
+@media(min-width:1921px){
+ .hero{border-radius:12px}
+}
+@media(min-width:621px) and (max-height:760px){
+ .hero h1{font-size:clamp(40px,4vw,60px)}
+ .hero-copy{padding-top:28px;padding-bottom:28px}
+ .hero .eyebrow{margin-bottom:18px}
+ .hero h1{margin-bottom:20px}
+}
+/* Never clip the copy to force a viewport height on phones or at text zoom. */
+@media(max-width:620px){
+ .hero{min-height:calc(100svh - 75px);grid-template-rows:auto minmax(220px,1fr)}
+ .hero-image.transformation{height:100%;min-height:260px}
+}
