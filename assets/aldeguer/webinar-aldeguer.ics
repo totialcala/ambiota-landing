@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AM Biota//Webinar Aldeguer//CA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:webinar-aldeguer-20261223@ambiota.com
+DTSTAMP:20261217T120000Z
+DTSTART:20261223T113000Z
+DTEND:20261223T123000Z
+SUMMARY:Webinar AM Biota · La microbiota amb el Dr. Xavier Aldeguer
+DESCRIPTION:En directe per Zoom. L'enllaç personal t'arriba per correu.
+LOCATION:Zoom (enllaç al teu correu)
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:El webinar comença en 30 minuts
+END:VALARM
+END:VEVENT
+END:VCALENDAR
