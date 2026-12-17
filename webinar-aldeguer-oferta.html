@@ -61,6 +61,43 @@ h1{font-size:clamp(34px,5.4vw,54px);margin:12px 0 16px}
 .cond dt{font-weight:700}.cond dd{margin:0;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){.player{transform:none}}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '790350053708990');
+  fbq('track', 'PageView');
+  window.ambiotaMetaPixelFallback = function(eventName, params) {
+    var query = new URLSearchParams({
+      id: '790350053708990',
+      ev: eventName,
+      dl: window.location.href,
+      rl: document.referrer || '',
+      if: 'false',
+      ts: Date.now().toString()
+    });
+    if (params && params.content_name) query.set('cd[content_name]', params.content_name);
+    var img = new Image();
+    img.src = 'https://www.facebook.com/tr/?' + query.toString();
+  };
+  window.addEventListener('load', function() {
+    setTimeout(function() {
+      window.ambiotaMetaPixelFallback('PageView');
+    }, 1000);
+  });
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+       src="https://www.facebook.com/tr?id=790350053708990&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
 </head>
 <body>
 <div class="ok">✓ <b>Plaça reservada.</b> T'arribarà l'enllaç de Zoom per correu.</div>

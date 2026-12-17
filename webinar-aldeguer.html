@@ -1,4 +1,51 @@
-<title>Webinar Aldeguer landing</title>
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '790350053708990');
+  fbq('track', 'PageView');
+  window.ambiotaMetaPixelFallback = function(eventName, params) {
+    var query = new URLSearchParams({
+      id: '790350053708990',
+      ev: eventName,
+      dl: window.location.href,
+      rl: document.referrer || '',
+      if: 'false',
+      ts: Date.now().toString()
+    });
+    if (params && params.content_name) query.set('cd[content_name]', params.content_name);
+    var img = new Image();
+    img.src = 'https://www.facebook.com/tr/?' + query.toString();
+  };
+  window.addEventListener('load', function() {
+    setTimeout(function() {
+      window.ambiotaMetaPixelFallback('PageView');
+    }, 1000);
+  });
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+       src="https://www.facebook.com/tr?id=790350053708990&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Webinar gratuït · La microbiota, amb el Dr. Xavier Aldeguer · AM Biota</title>
+<meta name="description" content="Webinar gratuït en directe per Zoom amb el Dr. Xavier Aldeguer, gastroenteròleg i investigador. Dimecres 23 de desembre a les 12:30.">
+<meta property="og:title" content="La microbiota: un nou òrgan i la seva aplicació clínica">
+<meta property="og:description" content="Webinar gratuït amb el Dr. Xavier Aldeguer · Dc. 23/12 · 12:30 · Zoom">
+<meta property="og:image" content="https://www.ambiotaacademy.com/assets/aldeguer/aldeguer-gran.jpg">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
 <style>
@@ -302,7 +349,7 @@ document.getElementById('isPro').addEventListener('change',e=>{document.getEleme
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const f=e.target,ok=document.getElementById('ok');if(!f.n.value||!f.c.value||!f.e.value||!f.c1.checked){ok.textContent="Omple nom, cognoms, correu i accepta la privacitat.";return}const b=f.querySelector('.go');const q=new URLSearchParams(location.search);const pro=document.getElementById('isPro').checked;
 b.disabled=true;ok.textContent='Reservant la plaça…';
 fetch('/api/webinar-aldeguer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({first_name:f.n.value.trim(),last_name:f.c.value.trim(),email:f.e.value.trim(),phone:f.w.value.trim(),es_professional_salut:pro,professio:pro?document.getElementById('prof').value:'',especialitat:pro?document.getElementById('esp').value.trim():'',consentiment_privacitat:true,consentiment_newsletter:document.getElementById('c2').checked,src:q.get('src')||'landing',utm_source:q.get('utm_source')||undefined,utm_medium:q.get('utm_medium')||undefined,utm_campaign:q.get('utm_campaign')||undefined,utm_content:q.get('utm_content')||undefined,source_page:'webinar-aldeguer',page_url:location.href})})
-.then(r=>r.json().then(d=>({r,d}))).then(({r,d})=>{if(r.ok&&d.success){location.href='/webinar-aldeguer-oferta.html'}else{throw 0}})
+.then(r=>r.json().then(d=>({r,d}))).then(({r,d})=>{if(r.ok&&d.success){var lp={content_name:'webinar_aldeguer_20261223'};try{fbq('track','Lead',lp)}catch(e){}try{window.ambiotaMetaPixelFallback('Lead',lp)}catch(e){}setTimeout(function(){location.href='/webinar-aldeguer-oferta.html'},400)}else{throw 0}})
 .catch(()=>{b.disabled=false;ok.textContent="No s'ha pogut fer la inscripció. Torna-ho a provar o escriu-nos a info@ambiota.com."})});
 }
 </script>
