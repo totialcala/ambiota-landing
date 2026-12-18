@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:webinar-aldeguer-20261223-es@ambiota.com
 DTSTAMP:20261217T120000Z
-DTSTART:20261223T113000Z
-DTEND:20261223T123000Z
+DTSTART:20261223T130000Z
+DTEND:20261223T140000Z
 SUMMARY:Webinar AM Biota · La microbiota con el Dr. Xavier Aldeguer
 DESCRIPTION:En directo por Zoom. Tu enlace personal te llega por correo.
 LOCATION:Zoom (enlace en tu correo)

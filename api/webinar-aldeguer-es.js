@@ -1,4 +1,4 @@
-// Registro webinar Dr. Xavier Aldeguer 2026-12-23 12:30 (Madrid) · VERSION EN CASTELLANO
+// Registro webinar Dr. Xavier Aldeguer 2026-12-23 14:00 (Madrid) · VERSION EN CASTELLANO
 // Copia de api/webinar-aldeguer.js. Mismo Zoom, workflow de GHL propio (correos en castellano).
 //
 // Flux:
@@ -8,7 +8,7 @@
 //
 // Variables d'entorn (Vercel):
 //   GHL_WEBHOOK_WEBINAR_ALDEGUER_ES_URL (webhook del workflow de GHL en castellano)
-//   ZOOM_MEETING_ID_ALDEGUER           (nova: 83527206780)
+//   ZOOM_MEETING_ID_ALDEGUER_ES        (reunión en castellano, 14:00)
 //   ZOOM_ACCOUNT_ID / ZOOM_CLIENT_ID / ZOOM_CLIENT_SECRET (les mateixes del webinar Xevi)
 
 const CAMPAIGN = 'webinar_aldeguer_microbiota_es_20261223';
@@ -108,14 +108,14 @@ async function findExistingZoomRegistrant(accessToken, meetingId, email) {
 }
 
 async function registerZoomRegistrant(payload) {
-  const meetingId = requireEnv('ZOOM_MEETING_ID_ALDEGUER');
+  const meetingId = requireEnv('ZOOM_MEETING_ID_ALDEGUER_ES');
   const tokenResult = await getZoomAccessToken();
 
   if (!meetingId || !tokenResult.configured) {
     return {
       configured: false,
       missing: [
-        ...(!meetingId ? ['ZOOM_MEETING_ID_ALDEGUER'] : []),
+        ...(!meetingId ? ['ZOOM_MEETING_ID_ALDEGUER_ES'] : []),
         ...(tokenResult.missing || []),
       ],
     };
@@ -255,7 +255,7 @@ module.exports = async function handler(req, res) {
   const cleanPayload = {
     ...basePayload,
     zoom_configured: Boolean(zoomResult.configured),
-    zoom_meeting_id: zoomResult.meeting_id || requireEnv('ZOOM_MEETING_ID_ALDEGUER') || '',
+    zoom_meeting_id: zoomResult.meeting_id || requireEnv('ZOOM_MEETING_ID_ALDEGUER_ES') || '',
     zoom_registrant_id: zoomResult.registrant_id || '',
     zoom_join_url: zoomResult.join_url || '',
     zoom_registration_status: zoomResult.status || (zoomResult.configured ? 'created' : 'pending_configuration'),
