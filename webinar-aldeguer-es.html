@@ -221,11 +221,13 @@ input:focus,select:focus{border-color:var(--green);outline:none;box-shadow:0 0 0
  .card{grid-template-columns:minmax(0,1fr);min-height:0}.card .art{height:170px}.card .txt{padding:24px}
  .two{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.arrow path{stroke-dashoffset:0}}
+.sess{display:grid;gap:8px;margin:2px 0 18px}.sess p{margin:0 0 2px;font-size:14px;color:var(--muted)}.sess a,.sess div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;font-size:15px;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);background:#fff}.sess div{background:var(--lime);border-color:var(--lime)}.sess b{font-size:16px}.sess small{font-size:12.5px;color:var(--green);font-weight:700;white-space:nowrap}.sess div small{color:var(--ink)}.sess a:hover{border-color:var(--green)}
+@media(max-width:480px){.hero .top .date{font-size:11px;padding:4px 9px;letter-spacing:-.01em}}
 </style>
 
 
 <header class="hero">
-<div class="top"><img class="logo" src="/assets/aldeguer/logo-blanco.png" alt="AM Biota" width="150" height="30"><span class="date">Mié. 23 de diciembre · 14:00 h · Zoom</span></div>
+<div class="top"><img class="logo" src="/assets/aldeguer/logo-blanco.png" alt="AM Biota" width="150" height="30"><span class="date">Mié. 23/12 · 12:30 catalán · 14:00 castellano</span></div>
 <div class="txt">
 <span class="kick">Webinar gratuito en directo</span>
 <h1 class="serif">La microbiota: <em>un nuevo órgano</em> y su aplicación clínica.</h1>
@@ -245,6 +247,7 @@ input:focus,select:focus{border-color:var(--green);outline:none;box-shadow:0 0 0
 </div>
 <form id="f" novalidate>
 <span class="kick">Inscripción gratuita</span>
+<div class="sess"><p>Dos sesiones, el mismo webinar</p><a href="/webinar-aldeguer.html"><span><b>12:30</b> · en catalán</span><small>inscripción aquí →</small></a><div><span><b>14:00</b> · en castellano</span><small>✓ esta inscripción</small></div></div>
 <h2 class="serif">Reserva tu plaza.</h2>
 <p class="sub">Abierto a todos. Recibirás tu enlace personal de Zoom por correo.</p>
 <div class="two"><input id="n" name="n" placeholder="Nombre" autocomplete="given-name" aria-label="Nombre"><input id="c" name="c" placeholder="Apellidos" autocomplete="family-name" aria-label="Apellidos"></div>
