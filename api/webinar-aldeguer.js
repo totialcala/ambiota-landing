@@ -24,6 +24,9 @@ const SOURCE_MAP = {
   xavier: { label: 'Contactes Dr. Aldeguer', utm_source: 'xavier_aldeguer', utm_medium: 'direct', utm_content: 'ponent_share', tag: `${PREFIX}-src-xavier` },
   equip: { label: 'Contactes equip AM Biota', utm_source: 'ambiota_team', utm_medium: 'direct', utm_content: 'team_contacts', tag: `${PREFIX}-src-equip` },
   academy: { label: 'AM Biota Academy', utm_source: 'ambiota_academy', utm_medium: 'community', utm_content: 'skool_academy', tag: `${PREFIX}-src-academy` },
+  eli: { label: 'Enllac Eli', utm_source: 'eli', utm_medium: 'direct', utm_content: 'eli_share', tag: `${PREFIX}-src-eli` },
+  marta: { label: 'Enllac Marta', utm_source: 'marta', utm_medium: 'direct', utm_content: 'marta_share', tag: `${PREFIX}-src-marta` },
+  general: { label: 'Enllac general', utm_source: 'general', utm_medium: 'direct', utm_content: 'general_share', tag: `${PREFIX}-src-general` },
 };
 
 function normalizeSource(value) {
